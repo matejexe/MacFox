@@ -6,7 +6,7 @@
 > [!WARNING]
 > **Work in Progress:** This project is actively being worked on. Things might break, shift around, or look incomplete as I continue to tweak and update the stylesheets. Firefox updates can also break custom CSS, so consider waiting for the theme to catch up before updating.
 
-**MacFox** is a custom Firefox CSS theme built on top of the [WhiteSur](https://github.com/vinceliuice/WhiteSur-firefox-theme) theme. The goal is pretty simple: take the solid foundation of WhiteSur and refine it to look even better, feel smoother, and fix the visual bugs and rough edges that pop up in daily use. ✨
+**MacFox** is a custom Firefox CSS theme built on top of the [MacFox](https://github.com/vinceliuice/MacFox-firefox-theme) theme. The goal is pretty simple: take the solid foundation of MacFox and refine it to look even better, feel smoother, and fix the visual bugs and rough edges that pop up in daily use. ✨
 
 ## 💻 Supported Platforms
 
@@ -38,14 +38,14 @@ Since this is an active rework, I'm going through the stylesheets piece by piece
 
 - **Adaptive Tab Bar Colour Support:** Supports the [Adaptive Tab Bar Colour](https://addons.mozilla.org/firefox/addon/adaptive-tab-bar-colour/) extension so the headerbar and tab bar can match the active website's color.
 - **Core Styles (`userChrome.css` & `userContent.css`):** Custom styling for both the browser UI and internal Firefox pages.
-- **Modular Tweaks (`WhiteSur/` & `WhiteSur/parts/`):** Cleaned-up rules for the tabs bar, vertical tabs, URL bar, popups, panels, and title buttons.
-- **Light & Dark Support (`WhiteSur/colors/`):** Dedicated color palettes for both light and dark modes, plus fixes for inactive windows, private browsing, and dynamic extension themes.
-- **Custom Icons & Window Controls (`WhiteSur/icons/` & `WhiteSur/titlebuttons/`):** macOS-style traffic light buttons and symbolic SVG icons.
+- **Modular Tweaks (`MacFox/` & `MacFox/parts/`):** Cleaned-up rules for the tabs bar, vertical tabs, URL bar, popups, panels, and title buttons.
+- **Light & Dark Support (`MacFox/colors/`):** Dedicated color palettes for both light and dark modes, plus fixes for inactive windows, private browsing, and dynamic extension themes.
+- **Custom Icons & Window Controls (`MacFox/icons/` & `MacFox/titlebuttons/`):** macOS-style traffic light buttons and symbolic SVG icons.
 
 <details>
 <summary><b>🧩 Optional Add-on Stylesheets (Click to expand)</b></summary>
 
-Inside the `WhiteSur/` directory, there are extra stylesheets you can import or toggle in `userChrome.css` depending on your setup:
+Inside the `MacFox/` directory, there are extra stylesheets you can import or toggle in `userChrome.css` depending on your setup:
 
 - `hide-single-tab.css` — Hides the tab bar when only one tab is open
 - `rounded-title-buttons.css` — Adjusts window control button rounding
@@ -71,13 +71,13 @@ Inside the `WhiteSur/` directory, there are extra stylesheets you can import or 
    ```
 3. Go to `about:support`, locate **Profile Folder**, and click **Open Folder** (or **Show in Finder** / **Open Directory** depending on your OS).
 4. Create a folder named `chrome` inside your profile directory if it doesn't already exist.
-5. Copy `userChrome.css`, `userContent.css`, and the `WhiteSur` folder into that `chrome` folder so your directory looks like this:
+5. Copy `userChrome.css`, `userContent.css`, and the `MacFox` folder into that `chrome` folder so your directory looks like this:
    ```text
    <your-firefox-profile>/
    └── chrome/
        ├── userChrome.css
        ├── userContent.css
-       └── WhiteSur/
+       └── MacFox/
    ```
 6. *(Optional)* Install [Adaptive Tab Bar Colour](https://addons.mozilla.org/firefox/addon/adaptive-tab-bar-colour/) from Firefox Add-ons if you want Safari-style dynamic tab bar coloring.
 7. Restart Firefox to apply the theme.
@@ -86,6 +86,6 @@ Inside the `WhiteSur/` directory, there are extra stylesheets you can import or 
 
 ## 🙏 Credits
 
-- Massive credit to [vinceliuice](https://github.com/vinceliuice) for creating the original WhiteSur Firefox theme that this project is based on.
+- Massive credit to [vinceliuice](https://github.com/vinceliuice) for creating the original MacFox Firefox theme that this project is based on.
 
 *Found a bug or have a suggestion? Feel free to open an issue or submit a pull request.* 🐛

@@ -66,6 +66,6 @@
 
 /* Set theme version text in customization panel */
 #customization-footer::before {
-	content: "Firefox WhiteSur theme";
+	content: "Firefox MacFox theme";
 	padding: 9px;
 }

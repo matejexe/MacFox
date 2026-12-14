@@ -22,6 +22,6 @@
 @namespace xul "http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul";
 
 :root {
-	--gnome-inactive-tabbar-tab-color: color-mix(in srgb, var(--whitesur-ink) 60%, transparent) !important;
-	--gnome-inactive-tabbar-tab-active-color: color-mix(in srgb, var(--whitesur-ink) 60%, transparent) !important;
+	--gnome-inactive-tabbar-tab-color: color-mix(in srgb, var(--macfox-ink) 60%, transparent) !important;
+	--gnome-inactive-tabbar-tab-active-color: color-mix(in srgb, var(--macfox-ink) 60%, transparent) !important;
 }

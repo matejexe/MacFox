@@ -60,7 +60,7 @@ hbox[anonid="findbar-textbox-wrapper"] {
 	border-radius: 100px !important;
 }
 
-/* --whitesur-button-hover-color and --whitesur-button-active-color were never
+/* --macfox-button-hover-color and --macfox-button-active-color were never
  * defined -- these two rules were the only mentions of either name in the
  * tree. An undefined var() is invalid at computed-value time, so both
  * declarations were dropped and the close button had no hover or press state

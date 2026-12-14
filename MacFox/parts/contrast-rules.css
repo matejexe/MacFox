@@ -10,7 +10,7 @@
  * It works on top of any palette because it never redefines a variable in
  * terms of itself -- that would be a cycle, and the whole declaration would be
  * dropped. Everything is derived from the seed each palette declares,
- * --whitesur-ink (the direction text moves in: white on a dark palette, black
+ * --macfox-ink (the direction text moves in: white on a dark palette, black
  * on a light one). The seed is computed from the palette's own toolbar colour,
  * so a palette with weak text -- Solarized Dark's #93a1a1, One Dark's #abb2bf
  * -- gains the most.
@@ -22,36 +22,36 @@
 
 :root {
 	/* Text to full strength. */
-	--gnome-toolbar-color: var(--whitesur-ink) !important;
-	--gnome-sidebar-color: var(--whitesur-ink) !important;
-	--gnome-urlbar-color: var(--whitesur-ink) !important;
-	--gnome-button-menulist-color: var(--whitesur-ink) !important;
-	--gnome-tabbar-tab-active-color: var(--whitesur-ink) !important;
-	--gnome-tabbar-tab-hover-color: var(--whitesur-ink) !important;
+	--gnome-toolbar-color: var(--macfox-ink) !important;
+	--gnome-sidebar-color: var(--macfox-ink) !important;
+	--gnome-urlbar-color: var(--macfox-ink) !important;
+	--gnome-button-menulist-color: var(--macfox-ink) !important;
+	--gnome-tabbar-tab-active-color: var(--macfox-ink) !important;
+	--gnome-tabbar-tab-hover-color: var(--macfox-ink) !important;
 
 	/* Text that is meant to read as secondary stays secondary, but at 70%
 	 * rather than the 35% the palettes use. */
-	--gnome-tabbar-tab-color: color-mix(in srgb, var(--whitesur-ink) 70%, transparent) !important;
-	--gnome-inactive-toolbar-color: color-mix(in srgb, var(--whitesur-ink) 70%, transparent) !important;
-	--gnome-inactive-urlbar-color: color-mix(in srgb, var(--whitesur-ink) 70%, transparent) !important;
-	--gnome-inactive-tabbar-tab-color: color-mix(in srgb, var(--whitesur-ink) 60%, transparent) !important;
-	--gnome-inactive-tabbar-tab-active-color: color-mix(in srgb, var(--whitesur-ink) 70%, transparent) !important;
+	--gnome-tabbar-tab-color: color-mix(in srgb, var(--macfox-ink) 70%, transparent) !important;
+	--gnome-inactive-toolbar-color: color-mix(in srgb, var(--macfox-ink) 70%, transparent) !important;
+	--gnome-inactive-urlbar-color: color-mix(in srgb, var(--macfox-ink) 70%, transparent) !important;
+	--gnome-inactive-tabbar-tab-color: color-mix(in srgb, var(--macfox-ink) 60%, transparent) !important;
+	--gnome-inactive-tabbar-tab-active-color: color-mix(in srgb, var(--macfox-ink) 70%, transparent) !important;
 
 	/* Edges. Every palette draws borders close to its own background, which is
 	 * what makes the flat look; contrast mode wants them visible instead. */
-	--gnome-toolbar-border-color: color-mix(in srgb, var(--whitesur-ink) 45%, transparent) !important;
-	--gnome-popover-border-color: color-mix(in srgb, var(--whitesur-ink) 50%, transparent) !important;
-	--gnome-menu-border-color: color-mix(in srgb, var(--whitesur-ink) 50%, transparent) !important;
-	--gnome-popover-separator-color: color-mix(in srgb, var(--whitesur-ink) 40%, transparent) !important;
-	--gnome-urlbar-border-color: color-mix(in srgb, var(--whitesur-ink) 55%, transparent) !important;
-	--gnome-button-border-color: color-mix(in srgb, var(--whitesur-ink) 55%, transparent) !important;
-	--gnome-button-active-background-alt-border: color-mix(in srgb, var(--whitesur-ink) 55%, transparent) !important;
+	--gnome-toolbar-border-color: color-mix(in srgb, var(--macfox-ink) 45%, transparent) !important;
+	--gnome-popover-border-color: color-mix(in srgb, var(--macfox-ink) 50%, transparent) !important;
+	--gnome-menu-border-color: color-mix(in srgb, var(--macfox-ink) 50%, transparent) !important;
+	--gnome-popover-separator-color: color-mix(in srgb, var(--macfox-ink) 40%, transparent) !important;
+	--gnome-urlbar-border-color: color-mix(in srgb, var(--macfox-ink) 55%, transparent) !important;
+	--gnome-button-border-color: color-mix(in srgb, var(--macfox-ink) 55%, transparent) !important;
+	--gnome-button-active-background-alt-border: color-mix(in srgb, var(--macfox-ink) 55%, transparent) !important;
 
 	/* Hover and pressed states, roughly doubled from the palettes' 10%/15%. */
-	--gnome-popover-button-hover-background: color-mix(in srgb, var(--whitesur-ink) 22%, transparent) !important;
-	--gnome-popover-button-active-background: color-mix(in srgb, var(--whitesur-ink) 32%, transparent) !important;
-	--gnome-headerbar-button-hover-background: color-mix(in srgb, var(--whitesur-ink) 22%, transparent) !important;
-	--gnome-headerbar-button-active-background: color-mix(in srgb, var(--whitesur-ink) 32%, transparent) !important;
+	--gnome-popover-button-hover-background: color-mix(in srgb, var(--macfox-ink) 22%, transparent) !important;
+	--gnome-popover-button-active-background: color-mix(in srgb, var(--macfox-ink) 32%, transparent) !important;
+	--gnome-headerbar-button-hover-background: color-mix(in srgb, var(--macfox-ink) 22%, transparent) !important;
+	--gnome-headerbar-button-active-background: color-mix(in srgb, var(--macfox-ink) 32%, transparent) !important;
 
 	/* Menus and panels stop being translucent. Every palette sets these to
 	 * 0.95 alpha, which lets whatever is behind the window bleed through the
@@ -66,18 +66,18 @@
 
 	/* In-content deemphasised text (about:preferences descriptions) is
 	 * currentColor at 69% by default. */
-	--text-color-deemphasized: color-mix(in srgb, var(--whitesur-ink) 80%, transparent) !important;
+	--text-color-deemphasized: color-mix(in srgb, var(--macfox-ink) 80%, transparent) !important;
 
 	/* The blocked-download reds and ambers of parts/downloads.css, mixed
 	 * further toward the ink -- 45% of the hue against that sheet's 55% -- so
 	 * the badge and its warning line separate from the popover as clearly as
 	 * the rest of the panel does. */
-	--whitesur-download-critical: color-mix(in srgb, #e01b24 45%, var(--whitesur-ink)) !important;
-	--whitesur-download-warning: color-mix(in srgb, #f5a623 45%, var(--whitesur-ink)) !important;
-	--whitesur-download-information: color-mix(in srgb, #0a84ff 45%, var(--whitesur-ink)) !important;
+	--macfox-download-critical: color-mix(in srgb, #e01b24 45%, var(--macfox-ink)) !important;
+	--macfox-download-warning: color-mix(in srgb, #f5a623 45%, var(--macfox-ink)) !important;
+	--macfox-download-information: color-mix(in srgb, #0a84ff 45%, var(--macfox-ink)) !important;
 }
 
-/* WhiteSur dims and desaturates the idle URL bar (parts/headerbar-urlbar.css:
+/* MacFox dims and desaturates the idle URL bar (parts/headerbar-urlbar.css:
  * filter: saturate(0%), opacity: 0.8, restored on hover and focus). At higher
  * contrast the address is worth reading without hovering first. */
 #urlbar {

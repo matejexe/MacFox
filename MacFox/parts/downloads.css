@@ -39,7 +39,7 @@
  * A blocked download has to stay red and a warning amber -- that is the whole
  * message -- so these are not palette hues. What they need is to be legible on
  * the palette's surface, which is what Firefox's light-dark() pairs are for and
- * what they get wrong here. Mixing a fixed hue toward --whitesur-ink does the
+ * what they get wrong here. Mixing a fixed hue toward --macfox-ink does the
  * same job from the palette itself: ink is near-white on a dark palette and
  * near-black on a light one, so the mix lightens or darkens in the direction
  * that surface needs. Every palette declares the seed (it was added for the -i
@@ -52,9 +52,9 @@
  * better everywhere -- it is read as text, not only as an icon -- and the amber
  * holds 3.2:1, which is the threshold for the badge it fills. */
 :root {
-	--whitesur-download-critical: color-mix(in srgb, #e01b24 55%, var(--whitesur-ink, currentColor));
-	--whitesur-download-warning: color-mix(in srgb, #f5a623 55%, var(--whitesur-ink, currentColor));
-	--whitesur-download-information: color-mix(in srgb, #0a84ff 55%, var(--whitesur-ink, currentColor));
+	--macfox-download-critical: color-mix(in srgb, #e01b24 55%, var(--macfox-ink, currentColor));
+	--macfox-download-warning: color-mix(in srgb, #f5a623 55%, var(--macfox-ink, currentColor));
+	--macfox-download-information: color-mix(in srgb, #0a84ff 55%, var(--macfox-ink, currentColor));
 }
 
 /* ---- Progress bars ----------------------------------------------------- */
@@ -81,36 +81,36 @@
  * elements as well -- that spelling covers both. */
 #downloadsPanel,
 #downloadsListBox {
-	--icon-color-critical: var(--whitesur-download-critical) !important;
-	--icon-color-warning: var(--whitesur-download-warning) !important;
-	--icon-color-information: var(--whitesur-download-information) !important;
-	--text-color-error: var(--whitesur-download-critical) !important;
+	--icon-color-critical: var(--macfox-download-critical) !important;
+	--icon-color-warning: var(--macfox-download-warning) !important;
+	--icon-color-information: var(--macfox-download-information) !important;
+	--text-color-error: var(--macfox-download-critical) !important;
 }
 
 #downloadsListBox > richlistitem[verdict="Insecure"] .downloadBlockedBadge,
 #downloadsListBox > richlistitem[verdict="Malware"] .downloadBlockedBadge,
 #downloadsPanel-blockedSubview[verdict="Insecure"] .downloadsPanel-blockedSubview-image,
 #downloadsPanel-blockedSubview[verdict="Malware"] .downloadsPanel-blockedSubview-image {
-	fill: var(--whitesur-download-critical) !important;
+	fill: var(--macfox-download-critical) !important;
 }
 
 #downloadsListBox > richlistitem[verdict="PotentiallyUnwanted"] .downloadBlockedBadge,
 #downloadsListBox > richlistitem[verdict="DownloadSpam"] .downloadBlockedBadge,
 #downloadsPanel-blockedSubview[verdict="PotentiallyUnwanted"] .downloadsPanel-blockedSubview-image,
 #downloadsPanel-blockedSubview[verdict="DownloadSpam"] .downloadsPanel-blockedSubview-image {
-	fill: var(--whitesur-download-warning) !important;
+	fill: var(--macfox-download-warning) !important;
 }
 
 #downloadsListBox > richlistitem[verdict="Uncommon"] .downloadBlockedBadge,
 #downloadsPanel-blockedSubview[verdict="Uncommon"] .downloadsPanel-blockedSubview-image {
-	fill: var(--whitesur-download-information) !important;
+	fill: var(--macfox-download-information) !important;
 }
 
 /* The row's own warning text ("file was blocked"), which Firefox deliberately
  * exempts from the details opacity so it keeps its contrast. */
 #downloadsListBox > richlistitem[verdict="Insecure"] .downloadDetails,
 #downloadsListBox > richlistitem[verdict="Malware"] .downloadDetails {
-	color: var(--whitesur-download-critical) !important;
+	color: var(--macfox-download-critical) !important;
 }
 
 /* ---- Panel furniture --------------------------------------------------- */
@@ -134,5 +134,5 @@
 
 #downloadsPanel-blockedSubview-details1,
 #downloadsPanel-blockedSubview-details2 {
-	color: var(--whitesur-panel-secondary-text) !important;
+	color: var(--macfox-panel-secondary-text) !important;
 }

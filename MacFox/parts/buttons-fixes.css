@@ -30,7 +30,7 @@
 
 /* Remove the header bar buttons' hover styles. Firefox renamed these to
  * --toolbarbutton-background-color-*, so the old spellings alone stopped
- * working and Firefox's own hover was painted inside WhiteSur's: a second,
+ * working and Firefox's own hover was painted inside MacFox's: a second,
  * darker square, and from Firefox 158's Nova design a violet circle. */
 #nav-bar {
 	--toolbarbutton-background-color-active: transparent !important;

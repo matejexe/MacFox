@@ -40,10 +40,10 @@
  *
  * 70% of the panel's own text colour matches what Firefox was doing. It needs
  * no contrast-mode variant: parts/contrast-rules.css already promotes
- * --gnome-toolbar-color to the full --whitesur-ink, so this strengthens with
+ * --gnome-toolbar-color to the full --macfox-ink, so this strengthens with
  * everything else under -i. */
 :root {
-	--whitesur-panel-secondary-text: color-mix(in srgb, var(--gnome-toolbar-color) 70%, transparent);
+	--macfox-panel-secondary-text: color-mix(in srgb, var(--gnome-toolbar-color) 70%, transparent);
 }
 
 /* Every arrow panel: app menu, extensions, downloads, identity, permissions,
@@ -177,7 +177,7 @@ panel[type="arrow"]:not(.tooltip-xul-wrapper) {
 /* The "extension can't run here" / attention message and the panel footer. */
 #unified-extensions-panel .unified-extensions-item-message-deck,
 #unified-extensions-panel #unified-extensions-messages-container {
-	color: var(--whitesur-panel-secondary-text) !important;
+	color: var(--macfox-panel-secondary-text) !important;
 }
 
 /* Site information ("trust"), permissions and protections popups.
@@ -227,7 +227,7 @@ panel[type="arrow"]:not(.tooltip-xul-wrapper) {
 }
 
 .searchmode-switcher-panel-description {
-	color: var(--whitesur-panel-secondary-text) !important;
+	color: var(--macfox-panel-secondary-text) !important;
 }
 
 /* ...and the button itself in the address bar: the magnifier, the chevron and

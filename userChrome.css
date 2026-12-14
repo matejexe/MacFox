@@ -1,5 +1,5 @@
-/* Import WhiteSur base theme */
-@import "WhiteSur/theme.css";
+/* Import MacFox base theme */
+@import "MacFox/theme.css";
 @import "customChrome.css";
 
 /* ==========================================================================
@@ -15,7 +15,7 @@
   --gnome-tabbar-tab-active-background: color-mix(in srgb, var(--toolbar-color, #ffffff) 8%, transparent) !important;
   --gnome-tabbar-tab-active-hover-background: color-mix(in srgb, var(--toolbar-color, #ffffff) 11%, transparent) !important;
 
-  /* Map WhiteSur's headerbar, toolbar, and tab variables to Firefox's dynamic ATBC variables */
+  /* Map MacFox's headerbar, toolbar, and tab variables to Firefox's dynamic ATBC variables */
   --gnome-headerbar-background: var(--lwt-accent-color, #1e1e1e) !important;
   --gnome-inactive-headerbar-background: var(--lwt-accent-color-inactive, var(--lwt-accent-color, #242424)) !important;
   --gnome-toolbar-background: var(--toolbar-bgcolor, var(--lwt-accent-color, #1e1e1e)) !important;

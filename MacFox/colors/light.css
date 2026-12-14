@@ -145,5 +145,5 @@
 	/* Increase-contrast seed, read by parts/contrast-rules.css: the
 	 * extreme this palette moves text toward. Derived from
 	 * --gnome-toolbar-color above. */
-	--whitesur-ink: #191d1e;
+	--macfox-ink: #191d1e;
 }

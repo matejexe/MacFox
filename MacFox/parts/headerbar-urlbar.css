@@ -101,7 +101,7 @@ toolbarspring {
 	--urlbarview-background-color-selected: var(--gnome-popover-button-active-background) !important;
 	--urlbarview-background-color-hover: var(--gnome-popover-button-hover-background) !important;
 	--urlbarview-text-color-selected: var(--gnome-toolbar-color) !important;
-	--urlbarview-text-color-action: var(--whitesur-panel-secondary-text) !important;
+	--urlbarview-text-color-action: var(--macfox-panel-secondary-text) !important;
 	--urlbarview-separator-color: var(--gnome-popover-separator-color) !important;
 
 	/* The pill inside the address bar -- "Search with Google", a search-mode

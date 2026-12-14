@@ -315,7 +315,7 @@ tab[selected]:-moz-window-inactive {
 /* Active tab */
 .tab-background[selected] {
 	/* Firefox Nova clips its first background layer to the border area.
-	 * WhiteSur removes that border, so its selected-tab fill needs the full box. */
+	 * MacFox removes that border, so its selected-tab fill needs the full box. */
 	background-clip: border-box !important;
 	background-color: var(--gnome-tabbar-tab-active-background) !important;
 	background-image: none !important;
@@ -460,7 +460,7 @@ tab[selected]:-moz-window-inactive {
 /* @media (-moz-proton) { */
 	/* Firefox v89 beta tab fix */
 	.tab-background {
-		/* WhiteSur draws its own inset separators. Nova's transparent border
+		/* MacFox draws its own inset separators. Nova's transparent border
 		 * would leave space outside those lines; container stripes still win. */
 		border: 0 !important;
 		border-radius: 0 !important;
