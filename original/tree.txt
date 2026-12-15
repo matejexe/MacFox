@@ -1,0 +1,160 @@
+Folder PATH listing
+Volume serial number is 309E-FC45
+C:.
+|   tree.txt
+|   userChrome.css
+|   userContent.css
+|   
+\---WhiteSur
+    |   drag-window-headerbar-buttons.css
+    |   hide-single-tab.css
+    |   hide-window-buttons.css
+    |   matching-autocomplete-width.css
+    |   rounded-title-buttons.css
+    |   symbolic-tab-icons.css
+    |   system-icons.css
+    |   theme.css
+    |   
+    +---colors
+    |       dark.css
+    |       light.css
+    |       
+    +---custom
+    |       .gitignore
+    |       
+    +---icons
+    |       application-x-addon-symbolic.svg
+    |       applications-engineering-symbolic.svg
+    |       bookmarks-symbolic.svg
+    |       checkbox-checked-symbolic.svg
+    |       checkbox-symbolic.svg
+    |       edit-copy-symbolic.svg
+    |       edit-cut-symbolic.svg
+    |       edit-find-symbolic.svg
+    |       edit-paste-symbolic.svg
+    |       folder-download-symbolic.svg
+    |       folder-locked-symbolic.svg
+    |       folder-symbolic.svg
+    |       go-next-symbolic.svg
+    |       go-previous-symbolic.svg
+    |       mail-unread-symbolic.svg
+    |       open-menu-symbolic.svg
+    |       page-action.svg
+    |       page-symbolic.svg
+    |       pan-down-symbolic-light.svg
+    |       pan-down-symbolic.svg
+    |       pan-end-symbolic-light.svg
+    |       pan-end-symbolic.svg
+    |       pan-start-symbolic.svg
+    |       pan-up-symbolic.svg
+    |       permissions-granted.svg
+    |       preferences-system-symbolic.svg
+    |       preferences-system-time-symbolic-light.svg
+    |       preferences-system-time-symbolic.svg
+    |       printer-symbolic.svg
+    |       process-stop-symbolic.svg
+    |       radio-checked-symbolic.svg
+    |       radio-symbolic.svg
+    |       reader-mode.svg
+    |       save-to-pocket-light.svg
+    |       save-to-pocket.svg
+    |       security-broken-symbolic.svg
+    |       security-warning-symbolic.svg
+    |       star-symbolic.svg
+    |       starred-symbolic.svg
+    |       tab-new-symbolic.svg
+    |       toggle-right-sidebar-symbolic.svg
+    |       toggle-sidebar-symbolic.svg
+    |       tracking-protection-animatable.svg
+    |       tracking-protection.svg
+    |       user-home-symbolic.svg
+    |       user-not-tracked-dark.svg
+    |       user-not-tracked.svg
+    |       view-fullscreen-symbolic.svg
+    |       view-more-horizontal-symbolic.svg
+    |       view-refresh-symbolic.svg
+    |       view-restore-symbolic.svg
+    |       window-close-symbolic-light.svg
+    |       window-close-symbolic.svg
+    |       window-maximize-symbolic.svg
+    |       window-minimize-symbolic.svg
+    |       window-new-symbolic.svg
+    |       zoom-in-symbolic.svg
+    |       zoom-out-symbolic.svg
+    |       
+    +---parts
+    |       buttons-fixes.css
+    |       buttons.css
+    |       contrast-rules.css
+    |       contrast.css
+    |       csd.css
+    |       custom-icons.css
+    |       devtools.css
+    |       downloads.css
+    |       entries.css
+    |       findbar.css
+    |       headerbar-private-urlbar.css
+    |       headerbar-urlbar.css
+    |       headerbar.css
+    |       icons.css
+    |       in-content.css
+    |       inactive-window.css
+    |       linux.css
+    |       panels.css
+    |       places.css
+    |       popups-contents.css
+    |       popups.css
+    |       private-window.css
+    |       remove-white-flash.css
+    |       scrollbars.css
+    |       scrollbars.js
+    |       scrollbars.xml
+    |       tabsbar.css
+    |       titlebutton-dark.css
+    |       titlebutton-light.css
+    |       toolbox.css
+    |       vertical-tabs.css
+    |       windows.css
+    |       
+    \---titlebuttons
+            titlebutton-backdrop-dark.svg
+            titlebutton-backdrop.svg
+            titlebutton-close-active-dark.svg
+            titlebutton-close-active.svg
+            titlebutton-close-backdrop-dark.svg
+            titlebutton-close-backdrop.svg
+            titlebutton-close-dark.svg
+            titlebutton-close-hover-dark.svg
+            titlebutton-close-hover-inactive-dark.svg
+            titlebutton-close-hover-inactive.svg
+            titlebutton-close-hover.svg
+            titlebutton-close.svg
+            titlebutton-maximize-active-dark.svg
+            titlebutton-maximize-active.svg
+            titlebutton-maximize-backdrop-dark.svg
+            titlebutton-maximize-backdrop.svg
+            titlebutton-maximize-dark.svg
+            titlebutton-maximize-hover-dark.svg
+            titlebutton-maximize-hover-inactive-dark.svg
+            titlebutton-maximize-hover-inactive.svg
+            titlebutton-maximize-hover.svg
+            titlebutton-maximize.svg
+            titlebutton-minimize-active-dark.svg
+            titlebutton-minimize-active.svg
+            titlebutton-minimize-backdrop-dark.svg
+            titlebutton-minimize-backdrop.svg
+            titlebutton-minimize-dark.svg
+            titlebutton-minimize-hover-dark.svg
+            titlebutton-minimize-hover-inactive-dark.svg
+            titlebutton-minimize-hover-inactive.svg
+            titlebutton-minimize-hover.svg
+            titlebutton-minimize.svg
+            titlebutton-unmaximize-active-dark.svg
+            titlebutton-unmaximize-active.svg
+            titlebutton-unmaximize-backdrop-dark.svg
+            titlebutton-unmaximize-backdrop.svg
+            titlebutton-unmaximize-hover-dark.svg
+            titlebutton-unmaximize-hover-inactive-dark.svg
+            titlebutton-unmaximize-hover-inactive.svg
+            titlebutton-unmaximize-hover.svg
+            

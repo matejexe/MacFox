@@ -1,0 +1,142 @@
+/* Import WhiteSur base theme */
+@import "WhiteSur/theme.css";
+@import "customChrome.css";
+
+/* ==========================================================================
+   1. ADAPTIVE TAB BAR COLOUR (ATBC) VARIABLE MAPPING
+   ========================================================================== */
+:root {
+  /* Disable Firefox's slow native theme fade so CSS transitions take over */
+  --ext-theme-background-transition: none !important;
+  --inactive-window-transition: none !important;
+  /* Tab colors (subtle dark tint instead of bright grey) */
+  --gnome-tabbar-tab-background: transparent !important;
+  --gnome-tabbar-tab-hover-background: color-mix(in srgb, var(--toolbar-color, #ffffff) 6%, transparent) !important;
+  --gnome-tabbar-tab-active-background: color-mix(in srgb, var(--toolbar-color, #ffffff) 8%, transparent) !important;
+  --gnome-tabbar-tab-active-hover-background: color-mix(in srgb, var(--toolbar-color, #ffffff) 11%, transparent) !important;
+
+  /* Map WhiteSur's headerbar, toolbar, and tab variables to Firefox's dynamic ATBC variables */
+  --gnome-headerbar-background: var(--lwt-accent-color, #1e1e1e) !important;
+  --gnome-inactive-headerbar-background: var(--lwt-accent-color-inactive, var(--lwt-accent-color, #242424)) !important;
+  --gnome-toolbar-background: var(--toolbar-bgcolor, var(--lwt-accent-color, #1e1e1e)) !important;
+  --gnome-inactive-toolbar-background: var(--toolbar-bgcolor, #242424) !important;
+  --gnome-toolbar-color: var(--toolbar-color, var(--lwt-text-color, #ffffff)) !important;
+  --gnome-toolbar-border-color: var(--chrome-content-separator-color, rgba(255, 255, 255, 0.1)) !important;
+
+  /* Tab colors */
+  --gnome-tabbar-tab-background: transparent !important;
+  --gnome-tabbar-tab-hover-background: color-mix(in srgb, var(--toolbar-color, #ffffff) 10%, transparent) !important;
+  --gnome-tabbar-tab-active-background: var(--tab-selected-bgcolor, color-mix(in srgb, var(--toolbar-color, #ffffff) 16%, transparent)) !important;
+  --gnome-tabbar-tab-active-hover-background: color-mix(in srgb, var(--toolbar-color, #ffffff) 20%, transparent) !important;
+
+  /* URL Bar input field */
+  --gnome-urlbar-background: var(--toolbar-field-background-color, color-mix(in srgb, var(--toolbar-color, #ffffff) 10%, transparent)) !important;
+  --gnome-focused-urlbar-background: var(--toolbar-field-focus-background-color, var(--toolbar-bgcolor, #242428)) !important;
+  --gnome-urlbar-color: var(--toolbar-field-color, var(--toolbar-color, #ffffff)) !important;
+}
+
+/* Force top chrome containers to use the adaptive variables */
+#navigator-toolbox,
+#TabsToolbar,
+#nav-bar,
+#PersonalToolbar {
+  background-color: var(--lwt-accent-color) !important;
+  color: var(--toolbar-color, var(--lwt-text-color)) !important;
+}
+
+/* ==========================================================================
+   2. SMOOTH TRANSITIONS (300ms)
+   ========================================================================== */
+/* Restore 300ms duration across all toolbar elements, buttons, and icons */
+#navigator-toolbox *,
+#navigator-toolbox *::before,
+#navigator-toolbox *::after,
+.tabbrowser-tab,
+.tabbrowser-tab *,
+menupopup,
+panel,
+.urlbarView,
+.urlbarView * {
+  transition-duration: 300ms !important;
+}
+
+/* Keep ATBC color transitions smooth and synchronized at 300ms */
+#navigator-toolbox,
+#TabsToolbar,
+#nav-bar,
+#PersonalToolbar,
+.tab-background,
+#urlbar-background {
+  transition: background-color 300ms cubic-bezier(0, 0, 0, 1) !important,
+              border-color 300ms cubic-bezier(0, 0, 0, 1) !important,
+              color 300ms cubic-bezier(0, 0, 0, 1) !important,
+              opacity 300ms cubic-bezier(0, 0, 0, 1) !important,
+              transform 300ms cubic-bezier(0, 0, 0, 1) !important;
+}
+
+/* ==========================================================================
+   3. URL BAR & DROPDOWN STYLING (ADAPTIVE-SAFE)
+   ========================================================================== */
+
+/* Keep the top input bar sleek without the harsh blue focus ring, adapting to light/dark sites */
+#urlbar[open] > #urlbar-background,
+#urlbar[focused="true"] > #urlbar-background {
+  background: var(--toolbar-field-focus-background-color, var(--toolbar-bgcolor, rgba(36, 36, 40, 0.85))) !important;
+  border: 1px solid color-mix(in srgb, var(--toolbar-color, #ffffff) 16%, transparent) !important;
+  border-radius: 10px !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Drop below the Bookmarks Toolbar and constrain width to match the URL bar */
+.urlbarView[popover] {
+  margin-top: 48px !important; /* Adjust 30px-38px if needed */
+  margin-inline: auto !important;
+  inset-inline: 0 !important;
+  padding: 6px !important;
+  border-radius: 12px !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* Popover background adapts to the site's light/dark theme so text stays legible */
+.urlbarView-background {
+  background: color-mix(in srgb, var(--toolbar-field-focus-background-color, #1c1c20) 94%, transparent) !important;
+  backdrop-filter: blur(28px) !important;
+  border-radius: 12px !important;
+  border: 1px solid color-mix(in srgb, var(--toolbar-field-color, #ffffff) 14%, transparent) !important;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35) !important;
+}
+
+/* Fix inner spacing and row hover/selection highlights using adaptive text color */
+.urlbarView-body-outer,
+.urlbarView-body-inner {
+  background: transparent !important;
+  border: none !important;
+}
+
+.urlbarView-row {
+  border-radius: 8px !important;
+  padding-block: 4px !important;
+  color: var(--toolbar-field-color, inherit) !important;
+}
+
+.urlbarView-row[selected] > .urlbarView-row-inner,
+.urlbarView-row:hover > .urlbarView-row-inner {
+  background-color: color-mix(in srgb, var(--toolbar-field-color, #ffffff) 12%, transparent) !important;
+  border-radius: 8px !important;
+}
+
+/* Popover background uses a solid adaptive base so bookmarks/page text never bleed through */
+.urlbarView-background {
+  background-color: var(--lwt-accent-color, var(--toolbar-bgcolor, #1c1c20)) !important;
+  background-image: linear-gradient(
+    color-mix(in srgb, var(--toolbar-color, #ffffff) 6%, transparent),
+    color-mix(in srgb, var(--toolbar-color, #ffffff) 6%, transparent)
+  ) !important;
+  backdrop-filter: blur(28px) !important;
+  border-radius: 12px !important;
+  border: 1px solid color-mix(in srgb, var(--toolbar-color, #ffffff) 14%, transparent) !important;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45) !important;
+}
