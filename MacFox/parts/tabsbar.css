@@ -49,10 +49,6 @@
 }
 
 /* New hover effect */
-#TabsToolbar toolbarbutton {
-	fill-opacity: .6 !important;
-}
-
 #TabsToolbar toolbarbutton:not([disabled]):hover,
 #TabsToolbar toolbarbutton[open=true] {
 	fill-opacity: 1 !important;
@@ -91,34 +87,34 @@
  * tokens Firefox reads, keeping the older selected token for Firefox <=156.
  * Explicit palette colours also keep dark palettes readable on a light OS. */
 :root {
-	--tab-text-color: var(--gnome-tabbar-tab-color) !important;
-	--tab-text-color-hover: var(--gnome-tabbar-tab-hover-color) !important;
-	--tab-text-color-selected: var(--gnome-tabbar-tab-active-color) !important;
+	--tab-text-color: var(--lwt-text-color, var(--toolbar-color, inherit)) !important;
+	--tab-text-color-hover: var(--lwt-text-color, var(--toolbar-color, inherit)) !important;
+	--tab-text-color-selected: var(--tab-selected-textcolor, var(--toolbar-color, inherit)) !important;
 	--tab-selected-textcolor: var(--gnome-tabbar-tab-active-color) !important; /* fxcss-keep: Firefox <=156 */
 }
 
 :root:-moz-window-inactive {
-	--tab-text-color: var(--gnome-inactive-tabbar-tab-color) !important;
-	--tab-text-color-hover: var(--gnome-inactive-tabbar-tab-color) !important;
+	--tab-text-color: var(--lwt-text-color, var(--gnome-inactive-tabbar-tab-color)) !important;
+	--tab-text-color-hover: var(--lwt-text-color, var(--gnome-inactive-tabbar-tab-color)) !important;
 	--tab-text-color-selected: var(--gnome-inactive-tabbar-tab-active-color) !important;
 }
 
 tab {
-	color: var(--gnome-tabbar-tab-color) !important;
+	color: var(--lwt-text-color, var(--toolbar-color, inherit)) !important;
 	font-family: SF Pro, inherit;
 	font-size: 1em;
 }
 
 tab:hover {
-	color: var(--gnome-tabbar-tab-hover-color) !important;
+	color: var(--lwt-text-color, var(--toolbar-color, inherit)) !important;
 }
 
 tab[selected] {
-	color: var(--gnome-tabbar-tab-active-color) !important;
+	color: var(--tab-selected-textcolor, var(--toolbar-color, inherit)) !important;
 }
 
 tab:-moz-window-inactive {
-	color: var(--gnome-inactive-tabbar-tab-color) !important;
+	color: var(--lwt-text-color, var(--gnome-inactive-tabbar-tab-color)) !important;
 }
 
 tab[selected]:-moz-window-inactive {
@@ -293,7 +289,6 @@ tab[selected]:-moz-window-inactive {
 /* change background of tabs based on mode to not rely on theme */
 .tab-background {
 	background-color: var(--gnome-tabbar-tab-background) !important;
-	transition: all 200ms;
 }
 .tabbrowser-tab::after,
 .tabbrowser-tab::before {
