@@ -89,7 +89,7 @@
 :root {
 	--tab-text-color: var(--lwt-text-color, var(--toolbar-color, inherit)) !important;
 	--tab-text-color-hover: var(--lwt-text-color, var(--toolbar-color, inherit)) !important;
-	--tab-text-color-selected: var(--tab-selected-textcolor, var(--toolbar-color, inherit)) !important;
+	--tab-text-color-selected: var(--gnome-tabbar-tab-active-color) !important;
 	--tab-selected-textcolor: var(--gnome-tabbar-tab-active-color) !important; /* fxcss-keep: Firefox <=156 */
 }
 
@@ -110,7 +110,7 @@ tab:hover {
 }
 
 tab[selected] {
-	color: var(--tab-selected-textcolor, var(--toolbar-color, inherit)) !important;
+	color: var(--gnome-tabbar-tab-active-color) !important;
 }
 
 tab:-moz-window-inactive {

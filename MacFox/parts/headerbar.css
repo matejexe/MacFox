@@ -22,7 +22,7 @@
 }
 
 /* Headerbar buttons */
-#nav-bar toolbarbutton:not(#urlbar-zoom-button):not(.subviewbutton):not(.toolbarbutton-1) {
+#nav-bar toolbarbutton:not(#urlbar-zoom-button):not(.subviewbutton) {
 	border: none !important;
 	box-shadow: none !important;
 	background: none !important;

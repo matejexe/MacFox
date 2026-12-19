@@ -14,7 +14,7 @@
   --gnome-toolbar-background: var(--toolbar-bgcolor, var(--lwt-accent-color, #1e1e1e)) !important;
   --gnome-inactive-toolbar-background: var(--toolbar-bgcolor, #242424) !important;
   --gnome-toolbar-color: var(--toolbar-color, var(--lwt-text-color, #ffffff)) !important;
-  --gnome-toolbar-border-color: var(--chrome-content-separator-color, rgba(255, 255, 255, 0.1)) !important;
+  --gnome-toolbar-border-color: color-mix(in srgb, var(--toolbar-color, var(--lwt-text-color, #ffffff)) 25%, transparent) !important;
 
   /* Tab colors */
   --gnome-tabbar-tab-background: transparent !important;
@@ -26,6 +26,18 @@
   --gnome-urlbar-background: var(--toolbar-field-background-color, color-mix(in srgb, var(--toolbar-color, #ffffff) 10%, transparent)) !important;
   --gnome-focused-urlbar-background: var(--toolbar-field-focus-background-color, var(--toolbar-bgcolor, #242428)) !important;
   --gnome-urlbar-color: var(--toolbar-field-color, var(--toolbar-color, #ffffff)) !important;
+}
+
+/* Popouts match the adaptive tab bar colour */
+menupopup,
+panel[type="arrow"]:not(.tooltip-xul-wrapper),
+.panel-arrowcontent,
+.searchmode-switcher-panel,
+.searchmode-switcher-panel-list,
+.urlbarView[popover] {
+  --gnome-menu-background: var(--lwt-accent-color, var(--gnome-tabstoolbar-background)) !important;
+  --gnome-popover-background: var(--lwt-accent-color, var(--gnome-tabstoolbar-background)) !important;
+  --arrowpanel-background: var(--gnome-popover-background) !important;
 }
 
 /* Force top chrome containers to use the adaptive variables */
@@ -83,9 +95,12 @@ panel,
 
 /* Sit directly under the URL bar and match its width and radius */
 .urlbarView[popover] {
+  width: var(--urlbar-width) !important;
+  max-width: var(--urlbar-width) !important;
+  box-sizing: border-box !important;
   margin-inline: auto !important;
   inset-inline: 0 !important;
-  padding: 6px !important;
+  padding: 0 !important;
   border-radius: var(--arrowpanel-border-radius, 8px) !important;
   background: transparent !important;
   box-shadow: none !important;
