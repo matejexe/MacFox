@@ -8,22 +8,6 @@
 
 **MacFox** is a custom Firefox CSS theme built on top of the [WhiteSur](https://github.com/vinceliuice/WhiteSur-firefox-theme) theme. The goal is pretty simple: take the solid foundation of WhiteSur and refine it to look even better, feel smoother, and fix the visual bugs and rough edges that pop up in daily use. ✨
 
-## 🐛 Known Bugs & Visual Issues
-
-> [!CAUTION]
-> **Heads up — lots of things are still broken or half-themed.** Because MacFox is still catching up to newer Firefox releases, several UI parts either look off or fall back to stock Firefox styling. Help tracking down or fixing these is always welcome!
-
-| Area | What's Wrong | Status |
-| :--- | :--- | :---: |
-| **Popups & Menus** | Top-right hamburger menu, extension popups, and downloads popup are overly rounded (instead of squared like the rest of the theme) and have off colors. | 🔴 Broken |
-| **URL Bar Dropdown** | Results dropdown doesn't match the URL bar visually, and there is a noticeable gap between the URL bar and the dropdown. | 🔴 Broken |
-| **Settings & Menus** | `about:preferences` (Settings) and related internal menus don't match the theme's UI. | 🔴 Broken |
-| **SVG Icons** | Some custom SVGs appear to get overwritten or ignored by newer Firefox updates. | 🟡 Unsure / Investigating |
-| **Windows Taskbar Web Apps** | Moving/pinning a tab to the Windows taskbar to open as a standalone web app causes custom SVGs and theme UI to disappear completely. | 🔴 Broken |
-| **Half Stock / Half Themed UI** | Roughly half of the browser renders with MacFox styling while newer Firefox components stay stock. | 🟠 Ongoing |
-
----
-
 ## 💻 Supported Platforms
 
 Based on the window control and OS-specific stylesheets included in the theme, MacFox supports:
