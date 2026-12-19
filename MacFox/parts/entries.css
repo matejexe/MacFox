@@ -16,11 +16,10 @@
 	margin: 0 !important;
 	padding: 6px !important;
 	box-sizing: border-box;
-	transition: all 100ms;
+	transition: all 300ms;
 }
 
 /* Entries focused */
-#urlbar[breakout][breakout-extend],
 #searchbar:focus-within,
 .findbar-textbox[focused],
 .findbar-textbox:focus,
@@ -28,7 +27,7 @@
 	outline: 2px solid var(--gnome-focused-urlbar-border-color) !important;
 	outline-offset: -2px;
 	-moz-outline-radius: 8px;
-	transition: all 100ms;
+	transition: all 300ms;
 }
 
 /* Inactive window entries */

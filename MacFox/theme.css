@@ -22,7 +22,10 @@
 @import "parts/windows.css";
 @import "parts/private-window.css";
 @import "parts/linux.css";
-/* Add Custom themes so user only needs to copy items*/
+/* Add Custom themes so user only needs to copy items (install.sh -t THEMENAME).
+ * Exactly one of the theme-*.css files below should be active at a time.
+ * The -t flag in install.sh picks one; leave all commented-out if you want
+ * the default (no extra theme). */
 @import "custom/tabs-swapclose.css";
 @import "custom/singletabhidden.css";
 @import "custom/hideextension.css";
@@ -61,7 +64,11 @@
  * loaded: automatic under the OS setting, and unconditional when install.sh -i
  * copied the opt-in sheet into the profile. */
 @import "parts/contrast.css";
-@import "custom/increase-contrast.css";
+/* formerly custom/increase-contrast.css — contrast-rules.css is now
+ * loaded exclusively via parts/contrast.css above, which applies only
+ * when the OS requests increased contrast (prefers-contrast: more).
+ * Do not remove this import unless you are also removing the media
+ * query from parts/contrast.css. */
 @namespace xul "http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul";
 
 /* Set theme version text in customization panel */

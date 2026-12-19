@@ -46,7 +46,7 @@
 	min-height: 28px !important;
 	min-width: 28px !important;
 	color: var(--gnome-toolbar-color) !important;
-	transition: all 200ms;
+	transition: all 300ms;
 }
 
 /* Text buttons */
@@ -247,7 +247,7 @@ menulist>menupopup>menu {
 	min-height: 28px !important;
 	min-width: 32px !important;
 	border-radius: 0 !important;
-	transition: all 100ms;
+	transition: all 300ms;
 }
 
 #TabsToolbar .toolbarbutton-1 image {
@@ -318,7 +318,7 @@ menulist>menupopup>menu {
 button.popup-notification-primary-button,
 #editBookmarkPanelDoneButton,
 #tracking-action-block {
-	color: white !important;
+	color: var(--theme-alt-color, white) !important;
 	background: var(--gnome-button-suggested-action-background) !important;
 	border-color: var(--gnome-button-suggested-action-border-color) !important;
 	border-bottom-color: var(--gnome-button-suggested-action-border-accent-color) !important;
@@ -344,7 +344,7 @@ button.popup-notification-primary-button.popup-notification-button:active,
 /* Buttons with destructive action */
 #editBookmarkPanelRemoveButton,
 #PanelUI-panic-view-button {
-	color: white !important;
+	color: var(--theme-alt-color, white) !important;
 	background: var(--gnome-button-destructive-action-background) !important;
 	border-color: var(--gnome-button-destructive-action-border-color) !important;
 	border-bottom-color: var(--gnome-button-destructive-action-border-accent-color) !important;

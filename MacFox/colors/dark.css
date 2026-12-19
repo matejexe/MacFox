@@ -152,7 +152,6 @@
 		--in-content-danger-button-background-active: var(--theme-primary-color-hover) !important; /* fxcss-keep: ESR 140 still reads it */
 		--safari-warning-security: rgb(202,49,66) !important;
 		--safari-safe-color: rgb(1,203,67) !important;
-		--toolbar-field-focus-color: transparent !important;
 		--focus-outline-color: transparent !important;
 		/* fix new styles added in v119 - */
 		--toolbar-field-focus-color: var(--gnome-urlbar-color) !important;

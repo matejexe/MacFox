@@ -145,7 +145,6 @@
 	--new-tab-background: rgb(233,233,233) !important;
 	/* Matches dark.css, which has always set this. */
 	--in-content-page-background: var(--new-tab-background) !important;
-	--toolbar-field-focus-color: transparent !important;
 	--focus-outline-color: transparent !important;
 	/* fix new styles added in v119 - */
 	--toolbar-field-focus-color: var(--gnome-urlbar-color) !important;

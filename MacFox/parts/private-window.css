@@ -95,9 +95,9 @@
 	background-color: var(--macfox-private-tab-active-hover-background) !important;
 }
 
-:root[privatebrowsingmode="temporary"] #TabsToolbar .scrollbutton-up:not([disabled]):hover,
-:root[privatebrowsingmode="temporary"] #TabsToolbar .scrollbutton-down:not([disabled]):hover {
-	background-color: var(--macfox-private-tab-active-hover-background) !important;
+:root[privatebrowsingmode="temporary"] #TabsToolbar arrowscrollbox::part(scrollbutton-up):not([disabled]):hover,
+:root[privatebrowsingmode="temporary"] #TabsToolbar arrowscrollbox::part(scrollbutton-down):not([disabled]):hover {
+	--arrowscrollbox-scrolicon-hover-background-color: var(--macfox-private-tab-active-hover-background) !important;
 }
 
 /* URL bar, search bar and findbar entries -- the job

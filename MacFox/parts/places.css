@@ -143,9 +143,25 @@ sidebar-main {
 		color: var(--gnome-toolbar-color) !important;
 	}
 
+	#placesToolbar toolbarbutton:not([disabled]) {
+		border-radius: 8px !important;
+		padding: 0 4px !important;
+		min-height: 26px !important;
+		min-width: 26px !important;
+	}
+
 	#placesToolbar toolbarbutton:not([disabled]):hover,
 	#placesMenu > menu:hover {
 		background-color: var(--gnome-headerbar-button-hover-background) !important;
+	}
+
+	#placesToolbar toolbarbutton:not([disabled]):active {
+		background-color: var(--gnome-headerbar-button-active-background) !important;
+	}
+
+	#placesToolbar toolbarbutton[disabled] {
+		opacity: 0.5 !important;
+		color: var(--gnome-inactive-toolbar-color) !important;
 	}
 
 	/* The left pane keeps the sidebar's colour, the results pane the toolbar's,
@@ -182,7 +198,7 @@ sidebar-main {
 		background-color: var(--gnome-urlbar-background) !important;
 		color: var(--gnome-urlbar-color) !important;
 		border: 1px solid var(--gnome-urlbar-border-color) !important;
-		border-radius: 6px !important;
+		border-radius: 8px !important;
 	}
 
 	#searchFilter:focus-within {

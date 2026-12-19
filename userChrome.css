@@ -8,12 +8,6 @@
   /* Disable Firefox's slow native theme fade so CSS transitions take over */
   --ext-theme-background-transition: none !important;
   --inactive-window-transition: none !important;
-  /* Tab colors (subtle dark tint instead of bright grey) */
-  --gnome-tabbar-tab-background: transparent !important;
-  --gnome-tabbar-tab-hover-background: color-mix(in srgb, var(--toolbar-color, #ffffff) 6%, transparent) !important;
-  --gnome-tabbar-tab-active-background: color-mix(in srgb, var(--toolbar-color, #ffffff) 8%, transparent) !important;
-  --gnome-tabbar-tab-active-hover-background: color-mix(in srgb, var(--toolbar-color, #ffffff) 11%, transparent) !important;
-
   /* Map MacFox's headerbar, toolbar, and tab variables to Firefox's dynamic ATBC variables */
   --gnome-headerbar-background: var(--lwt-accent-color, #1e1e1e) !important;
   --gnome-inactive-headerbar-background: var(--lwt-accent-color-inactive, var(--lwt-accent-color, #242424)) !important;
@@ -65,11 +59,11 @@ panel,
 #nav-bar,
 #PersonalToolbar,
 .tab-background,
-#urlbar-background {
-  transition: background-color 300ms cubic-bezier(0, 0, 0, 1) !important,
-              border-color 300ms cubic-bezier(0, 0, 0, 1) !important,
-              color 300ms cubic-bezier(0, 0, 0, 1) !important,
-              opacity 300ms cubic-bezier(0, 0, 0, 1) !important,
+.urlbar-background {
+  transition: background-color 300ms cubic-bezier(0, 0, 0, 1),
+              border-color 300ms cubic-bezier(0, 0, 0, 1),
+              color 300ms cubic-bezier(0, 0, 0, 1),
+              opacity 300ms cubic-bezier(0, 0, 0, 1),
               transform 300ms cubic-bezier(0, 0, 0, 1) !important;
 }
 
@@ -78,11 +72,11 @@ panel,
    ========================================================================== */
 
 /* Keep the top input bar sleek without the harsh blue focus ring, adapting to light/dark sites */
-#urlbar[open] > #urlbar-background,
-#urlbar[focused="true"] > #urlbar-background {
+#urlbar[open] > .urlbar-background,
+#urlbar[focused] > .urlbar-background {
   background: var(--toolbar-field-focus-background-color, var(--toolbar-bgcolor, rgba(36, 36, 40, 0.85))) !important;
   border: 1px solid color-mix(in srgb, var(--toolbar-color, #ffffff) 16%, transparent) !important;
-  border-radius: 10px !important;
+  border-radius: var(--arrowpanel-border-radius, 8px) !important;
   outline: none !important;
   box-shadow: none !important;
 }
@@ -92,7 +86,7 @@ panel,
   margin-inline: auto !important;
   inset-inline: 0 !important;
   padding: 6px !important;
-  border-radius: 10px !important;
+  border-radius: var(--arrowpanel-border-radius, 8px) !important;
   background: transparent !important;
   box-shadow: none !important;
   border: none !important;
@@ -125,7 +119,7 @@ panel,
     color-mix(in srgb, var(--toolbar-color, #ffffff) 6%, transparent)
   ) !important;
   backdrop-filter: blur(28px) !important;
-  border-radius: 10px !important;
+  border-radius: var(--arrowpanel-border-radius, 8px) !important;
   border: 1px solid color-mix(in srgb, var(--toolbar-color, #ffffff) 14%, transparent) !important;
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45) !important;
+  box-shadow: var(--gnome-popover-shadow, 0 14px 36px rgba(0, 0, 0, 0.45)) !important;
 }

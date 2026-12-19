@@ -106,7 +106,9 @@ panelview {
 
 /* Style popovers menu buttons */
 .subviewbutton:not(.subviewbutton-back),
-.toolbarbutton-1,
+panel .toolbarbutton-1,
+panelview .toolbarbutton-1,
+#customization-palette .toolbarbutton-1,
 .protections-popup-category,
 .protections-popup-category[disabled],
 .identity-popup-content-blocking-category {
@@ -122,7 +124,9 @@ panelview {
 }
 
 .subviewbutton[disabled],
-.toolbarbutton-1[disabled],
+panel .toolbarbutton-1[disabled],
+panelview .toolbarbutton-1[disabled],
+#customization-palette .toolbarbutton-1[disabled],
 .identity-popup-content-blocking-category[disabled] {
 	opacity: 0.5 !important;
 	color: var(--gnome-inactive-toolbar-color) !important;
@@ -134,7 +138,9 @@ panelview {
 }
 
 .subviewbutton:not([disabled]):hover,
-.toolbarbutton-1:not([disabled]):hover,
+panel .toolbarbutton-1:not([disabled]):hover,
+panelview .toolbarbutton-1:not([disabled]):hover,
+#customization-palette .toolbarbutton-1:not([disabled]):hover,
 .protections-popup-category:not([disabled]):hover,
 .identity-popup-content-blocking-category:not([disabled]):hover {
 	background: var(--gnome-popover-button-hover-background) !important;

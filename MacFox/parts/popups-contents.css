@@ -130,7 +130,7 @@
 	stroke: var(--gnome-button-suggested-action-border-color) !important;
 }
 #confirmation-hint-message {
-	color: white !important;
+	color: var(--theme-alt-color, white) !important;
 }
 
 /* Identity popup */
@@ -227,7 +227,7 @@
 
 #protections-popup[hasException] #protections-popup-tp-switch-section {
 	margin-bottom: 10px !important;
-	color: white !important;
+	color: var(--theme-alt-color, white) !important;
 }
 
 #protections-popup[hasException] #protections-popup-tp-switch-section,

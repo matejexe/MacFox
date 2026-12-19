@@ -11,10 +11,8 @@
 }
 
 /* Tabs scroll icons */
-#TabsToolbar .scrollbutton-up {
-	list-style-image: url("../icons/pan-start-symbolic.svg") !important;
-}
-#TabsToolbar .scrollbutton-down {
+#TabsToolbar arrowscrollbox::part(scrollbutton-up),
+#TabsToolbar arrowscrollbox::part(scrollbutton-down) {
 	list-style-image: url("../icons/pan-start-symbolic.svg") !important;
 }
 

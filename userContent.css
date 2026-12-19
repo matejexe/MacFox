@@ -39,17 +39,13 @@
 @import "MacFox/custom/theme-tokyonight.css";
 /* Maps the palette onto Firefox's in-content design tokens. */
 @import "MacFox/parts/in-content.css";
-/* Increase contrast: automatic under the OS setting, and unconditional when
- * install.sh -i put the opt-in sheet in the profile. */
+/* Increase contrast: automatic under the OS setting (loaded via
+ * theme.css -> parts/contrast.css with prefers-contrast: more media query).
+ * The unconditional custom sheet is no longer needed since the OS-level
+ * media query handles it exclusively. */
 @import "MacFox/parts/contrast.css";
-@import "MacFox/custom/increase-contrast.css";
 
-/* test to change the session restore page */
-#main-window[sessionrestored="true"] browser>#document>html{
-	background-color: var(--new-tab-background) !important;
-}
-
-@-moz-document url(about:session-restore), url-prefix(about:sessionrestore), url(about:addons), url(about:preferences){
+@-moz-document url-prefix(about:sessionrestore), url(about:addons), url(about:preferences){
 	body {
 		background-color: var(--new-tab-background) !important;
 	}

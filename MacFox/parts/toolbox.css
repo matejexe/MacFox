@@ -125,10 +125,6 @@ findbar {
 	order: 1;
 }
 
-#navigator-toolbox #TabsToolbar {
-	order: 2;
-}
-
 #navigator-toolbox toolbar {
 	order: 10;
 }

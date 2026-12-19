@@ -336,9 +336,9 @@ tab[selected]:-moz-window-inactive {
 }
 
 /* Tabs scroll buttons hover */
-#TabsToolbar .scrollbutton-up:not([disabled]):hover,
-#TabsToolbar .scrollbutton-down:not([disabled]):hover {
-	background-color: var(--gnome-tabbar-tab-active-hover-background) !important;
+#TabsToolbar arrowscrollbox::part(scrollbutton-up):not([disabled]):hover,
+#TabsToolbar arrowscrollbox::part(scrollbutton-down):not([disabled]):hover {
+	--arrowscrollbox-scrolicon-hover-background-color: var(--gnome-tabbar-tab-active-hover-background) !important;
 }
 
 /* Full width tabs */

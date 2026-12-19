@@ -41,17 +41,6 @@
 	list-style-image: url("moz-icon://stock/open-menu-symbolic?size=dialog") !important;
 } */
 
-/* Popovers subview menu arrow */
-.PanelUI-subView .subviewbutton-nav::after {
-	content: "" !important;
-	filter: var(--gnome-icons-hack-filter);
-	background: url("moz-icon://stock/pan-start-symbolic?size=dialog");
-	background-size: contain;
-	height: 16px;
-	width: 16px;
-	margin-top: -2px !important;
-}
-
 /* Popovers subview back button */
 .subviewbutton-back {
 	list-style-image: url("moz-icon://stock/pan-start-symbolic?size=dialog") !important;
