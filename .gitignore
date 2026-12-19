@@ -1,0 +1,11 @@
+# Local Claude/CLI settings — may contain API keys and machine-specific paths
+.claude/settings.json
+.claude/settings.json.graphify-bak
+.claude/settings.local.json
+
+# Generated knowledge-graph build artifacts
+graphify-out/
+
+# Local-only notes and upstream reference snapshot
+memory/
+original/
