@@ -87,25 +87,15 @@ panel,
   box-shadow: none !important;
 }
 
-/* Drop below the Bookmarks Toolbar and constrain width to match the URL bar */
+/* Sit directly under the URL bar and match its width and radius */
 .urlbarView[popover] {
-  margin-top: 48px !important; /* Adjust 30px-38px if needed */
   margin-inline: auto !important;
   inset-inline: 0 !important;
   padding: 6px !important;
-  border-radius: 12px !important;
+  border-radius: 10px !important;
   background: transparent !important;
   box-shadow: none !important;
   border: none !important;
-}
-
-/* Popover background adapts to the site's light/dark theme so text stays legible */
-.urlbarView-background {
-  background: color-mix(in srgb, var(--toolbar-field-focus-background-color, #1c1c20) 94%, transparent) !important;
-  backdrop-filter: blur(28px) !important;
-  border-radius: 12px !important;
-  border: 1px solid color-mix(in srgb, var(--toolbar-field-color, #ffffff) 14%, transparent) !important;
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35) !important;
 }
 
 /* Fix inner spacing and row hover/selection highlights using adaptive text color */
@@ -135,7 +125,7 @@ panel,
     color-mix(in srgb, var(--toolbar-color, #ffffff) 6%, transparent)
   ) !important;
   backdrop-filter: blur(28px) !important;
-  border-radius: 12px !important;
+  border-radius: 10px !important;
   border: 1px solid color-mix(in srgb, var(--toolbar-color, #ffffff) 14%, transparent) !important;
   box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45) !important;
 }

@@ -52,6 +52,7 @@
 panel[type="arrow"]:not(.tooltip-xul-wrapper),
 .searchmode-switcher-panel {
 	--panel-background-color: var(--gnome-popover-background) !important;
+	--panel-border-radius: 8px !important;
 	--panel-text-color: var(--gnome-toolbar-color) !important;
 	--panel-border-color: var(--gnome-popover-border-color) !important;
 	--panel-separator-color: var(--gnome-popover-separator-color) !important;
