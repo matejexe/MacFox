@@ -95,6 +95,13 @@
 		--in-content-button-text-color: var(--gnome-button-menulist-color) !important; /* fxcss-keep: ESR 140 still reads it */
 	}
 
+	/* New tab search bar: same 8px corners and 1px edge as the URL bar. */
+	.search-wrapper content-search-handoff-ui {
+		--content-search-handoff-ui-border-radius: 8px !important;
+		--content-search-handoff-ui-border-width: 1px !important;
+		--content-search-handoff-ui-unfocused-border-color: var(--gnome-hover-urlbar-border-color) !important;
+	}
+
 	/* The preferences category list. It sits on the page background, so only
 	 * the selected row needs saying -- otherwise it keeps Firefox's blue tint
 	 * under every palette. */

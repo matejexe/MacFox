@@ -87,7 +87,6 @@
 /* Remove Burger button's left separator */
 #PanelUI-button {
 	border: 0 !important;
-	margin: 0 !important;
 	padding-inline-start: 0 !important;
 }
 
