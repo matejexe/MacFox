@@ -1,12 +1,18 @@
 # MacFox 🦊
 
-A macOS-inspired CSS theme for Firefox's browser UI — traffic-light window controls, a unified rounded URL bar and dropdown, smooth Adaptive Tab Bar Colour transitions, and matching light/dark styling. Built on [WhiteSur](https://github.com/vinceliuice/WhiteSur-firefox-theme) and refined for daily use.
+<p align="center">
+  A macOS-inspired CSS theme for Firefox's browser UI — traffic-light window controls, a unified rounded URL bar and dropdown, smooth Adaptive Tab Bar Colour transitions, and matching light/dark styling. Built on <a href="https://github.com/vinceliuice/WhiteSur-firefox-theme">WhiteSur</a> and refined for daily use.
+</p>
 
-![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Windows%20%7C%20macOS-lightgrey?style=flat-square)
-![Firefox](https://img.shields.io/badge/Firefox-115%2B-FF7139?style=flat-square&logo=firefox-browser&logoColor=white)
-![Based on WhiteSur](https://img.shields.io/badge/based%20on-WhiteSur-555?style=flat-square)
+<p align="center">
+  <img src="assets/preview.png" alt="MacFox theme preview" width="820">
+</p>
 
-<!-- TODO: add screenshot/GIF here -->
+<p align="center">
+  <img src="https://img.shields.io/badge/platform-Linux%20%7C%20Windows%20%7C%20macOS-0071e3?style=flat-square" alt="Platform">
+  <img src="https://img.shields.io/badge/Firefox-115%2B-FF7139?style=flat-square&logo=firefox-browser&logoColor=white" alt="Firefox">
+  <img src="https://img.shields.io/badge/based%20on-WhiteSur-8957e5?style=flat-square" alt="Based on WhiteSur">
+</p>
 
 > [!IMPORTANT]
 > MacFox is under active development, and Firefox UI updates can break `userChrome.css` themes. Pause automatic Firefox updates when convenient, and check that **Adaptive Tab Bar Colour** is installed — it is required for the Safari-style adaptive headerbar tint.
@@ -38,7 +44,7 @@ A macOS-inspired CSS theme for Firefox's browser UI — traffic-light window con
 | --- | --- |
 | **Firefox** | Recent desktop release (115+ recommended) |
 | **Platforms** | Linux (primary), Windows 10/11, macOS |
-| **Theme setting** | Set Firefox to **System theme — auto**, **Light**, or **Dark** in `about:addons`; let ATBC manage dynamic colours |
+| **Theme setting** | Set Firefox to **Dark** (recommended) in `about:addons`; let ATBC manage dynamic colours. Light mode is experimental and buggy |
 | **Extension** | [Adaptive Tab Bar Colour](https://addons.mozilla.org/firefox/addon/adaptive-tab-bar-colour/) — required |
 | **Firefox forks** | LibreWolf or Floorp may work, but minor layout tweaks may be needed |
 
