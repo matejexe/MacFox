@@ -113,6 +113,23 @@ tab[selected] {
 	color: var(--gnome-tabbar-tab-active-color) !important;
 }
 
+@media (prefers-color-scheme: light) {
+	:root:not(:-moz-window-inactive) {
+		--tab-text-color-selected: #000000 !important;
+		--tab-selected-textcolor: #000000 !important;
+	}
+	:root:not(:-moz-window-inactive) tab[selected],
+	:root:not(:-moz-window-inactive) .tabbrowser-tab[selected] .tab-content,
+	:root:not(:-moz-window-inactive) .tabbrowser-tab[selected] .tab-label,
+	:root:not(:-moz-window-inactive) .tabbrowser-tab[selected] .tab-text {
+		color: #000000 !important;
+	}
+	:root:not(:-moz-window-inactive) .tabbrowser-tab[selected] .tab-close-button {
+		color: #000000 !important;
+		fill: #000000 !important;
+	}
+}
+
 tab:-moz-window-inactive {
 	color: var(--lwt-text-color, var(--gnome-inactive-tabbar-tab-color)) !important;
 }
@@ -302,6 +319,22 @@ tab[selected]:-moz-window-inactive {
 	 * highlight and bottom border and it stands 1px proud of the row at both
 	 * ends. */
 	box-shadow: inset 0 1px var(--gnome-toolbar-border-color), inset 0 -1px var(--gnome-toolbar-border-color) !important;
+}
+/* New tab button: keep it icon-sized and centred. The 36px toolbar-button box
+ * plus its inset top/bottom edges left empty space right of the + and a
+ * border that stopped at the button's edge. Scoped to the horizontal strip;
+ * vertical tabs own their own rule in vertical-tabs.css. */
+#TabsToolbar :is(#tabs-newtab-button, #new-tab-button) {
+	width: 28px !important;
+	min-width: 28px !important;
+	padding: 0 !important;
+	margin: 0 !important;
+	justify-content: center !important;
+	-moz-box-pack: center !important;
+	box-shadow: none !important;
+}
+#TabsToolbar :is(#tabs-newtab-button, #new-tab-button) .toolbarbutton-icon {
+	margin: 0 auto !important;
 }
 #TabsToolbar .toolbarbutton-1:hover {
 	background: var(--gnome-tabbar-tab-hover-background) !important;

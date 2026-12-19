@@ -48,7 +48,7 @@ toolbarspring {
 }
 #urlbar {
 	background: transparent !important;
-	border-radius: 0 !important;
+	border-radius: 8px !important;
 }
 #PopupSearchAutoComplete {
 	background: var(--gnome-popover-background) !important;
@@ -65,13 +65,13 @@ toolbarspring {
 	box-shadow: none !important;
 	border: 0 !important;
 	background: transparent !important;
-	border-radius: 0 !important;
+	border-radius: 8px !important;
 }
 
 #urlbar[breakout][breakout-extend],
 #urlbar[open],
 #urlbar[popover-open] {
-	border-radius: 0 !important;
+	border-radius: 8px 8px 0 0 !important;
 }
 #urlbar[breakout][breakout-extend] {
 	top: 9.5px !important;
@@ -99,7 +99,7 @@ toolbarspring {
 	color: var(--gnome-toolbar-color) !important;
 	margin: 0 !important;
 	width: 100% !important;
-	border-radius: 0 !important;
+	border-radius: 0 0 8px 8px !important;
 }
 
 /* ...and the colours Firefox paints the results from, which the rule above

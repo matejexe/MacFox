@@ -98,15 +98,17 @@ panel,
     var(--macfox-urlbar-surface-overlay)
   ) !important;
   border: 1px solid var(--macfox-urlbar-border-color) !important;
-  border-radius: 0 !important;
+  border-radius: 8px !important;
   outline: none !important;
   box-shadow: none !important;
 }
 
-/* Open bar joins the dropdown below at the exact same width. */
+/* Open bar joins the dropdown below at the exact same width, with only its
+ * outer top corners rounded so bar and dropdown read as one container. */
 #urlbar[open] > .urlbar-background,
 #urlbar[popover-open] > .urlbar-background {
   inset-inline: 0 !important;
+  border-radius: 8px 8px 0 0 !important;
 }
 
 /* Sit directly under the URL bar and fill the anchored width */
@@ -117,7 +119,7 @@ panel,
   margin-inline: 0 !important;
   inset-inline: 0 !important;
   padding: 0 !important;
-  border-radius: 0 !important;
+  border-radius: 0 0 8px 8px !important;
   background: transparent !important;
   box-shadow: none !important;
   border: none !important;
@@ -151,7 +153,7 @@ panel,
     var(--macfox-urlbar-surface-overlay)
   ) !important;
   backdrop-filter: blur(28px) !important;
-  border-radius: 0 !important;
+  border-radius: 0 0 8px 8px !important;
   border: 1px solid var(--macfox-urlbar-border-color) !important;
   box-shadow: var(--gnome-popover-shadow, 0 14px 36px rgba(0, 0, 0, 0.45)) !important;
 }

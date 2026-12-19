@@ -92,10 +92,6 @@ toolbar .toolbarbutton-1{
 	transition: box-shadow 300ms;
 }
 
-#urlbar .urlbar-input-container {
-	border-radius: 0 !important;
-}
-
 #nav-bar-customization-target{
 	max-height: 36px !important;
 }
