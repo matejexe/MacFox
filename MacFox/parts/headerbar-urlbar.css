@@ -4,6 +4,8 @@
 
 #urlbar {
 	--urlbar-height: 30.00px !important;
+	/* No horizontal overhang when open: keep bar and dropdown edges equal. */
+	--urlbar-background-overhang-open: 0px !important;
 }
 #urlbar, #searchbar {
 	font-size: 1.2em !important;
@@ -112,6 +114,19 @@ toolbarspring {
 	--urlbar-box-background-color-active: var(--gnome-popover-button-active-background) !important;
 	--urlbar-box-background-color-focus: var(--gnome-popover-button-active-background) !important;
 	--urlbar-box-text-color-hover: var(--gnome-toolbar-color) !important;
+
+	/* Dropdown rows use zero margin in this theme; zero the native tokens too
+	 * so the joined background insets and clip-path match that layout. */
+	--urlbarview-margin-block: 0px !important;
+	--urlbarview-margin-inline: 0px !important;
+	/* Also zero on :root so derived joint-background outsets resolve to 0. */
+	--urlbar-background-overhang-open: 0px !important;
+}
+
+/* Result URLs: native Nova view colours them with --link-color (primary blue).
+ * Use the theme secondary text token, readable on both dark and light toolbars. */
+.urlbarView-row:not([selected]) .urlbarView-url {
+	color: var(--macfox-panel-secondary-text) !important;
 }
 
 .urlbarView-body-outer {

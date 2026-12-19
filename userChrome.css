@@ -85,6 +85,7 @@ panel,
 
 /* Keep the top input bar sleek without the harsh blue focus ring, adapting to light/dark sites */
 #urlbar[open] > .urlbar-background,
+#urlbar[popover-open] > .urlbar-background,
 #urlbar[focused] > .urlbar-background {
   background: var(--toolbar-field-focus-background-color, var(--toolbar-bgcolor, rgba(36, 36, 40, 0.85))) !important;
   border: 1px solid color-mix(in srgb, var(--toolbar-color, #ffffff) 16%, transparent) !important;
@@ -93,10 +94,17 @@ panel,
   box-shadow: none !important;
 }
 
-/* Sit directly under the URL bar and match its width and radius */
+/* Open bar joins the dropdown below into one continuous frame */
+#urlbar[open] > .urlbar-background,
+#urlbar[popover-open] > .urlbar-background {
+  border-bottom-left-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+
+/* Sit directly under the URL bar and fill the anchored width */
 .urlbarView[popover] {
-  width: var(--urlbar-width) !important;
-  max-width: var(--urlbar-width) !important;
+  width: auto !important;
+  max-width: none !important;
   box-sizing: border-box !important;
   margin-inline: auto !important;
   inset-inline: 0 !important;
@@ -128,6 +136,7 @@ panel,
 
 /* Popover background uses a solid adaptive base so bookmarks/page text never bleed through */
 .urlbarView-background {
+  inset-inline: 0 !important;
   background-color: var(--lwt-accent-color, var(--toolbar-bgcolor, #1c1c20)) !important;
   background-image: linear-gradient(
     color-mix(in srgb, var(--toolbar-color, #ffffff) 6%, transparent),
@@ -135,6 +144,8 @@ panel,
   ) !important;
   backdrop-filter: blur(28px) !important;
   border-radius: var(--arrowpanel-border-radius, 8px) !important;
+  border-top-left-radius: 0 !important;
+  border-top-right-radius: 0 !important;
   border: 1px solid color-mix(in srgb, var(--toolbar-color, #ffffff) 14%, transparent) !important;
   box-shadow: var(--gnome-popover-shadow, 0 14px 36px rgba(0, 0, 0, 0.45)) !important;
 }
