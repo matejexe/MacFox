@@ -44,7 +44,7 @@ Before installing, make sure your Firefox setup meets the following:
   * `toolkit.legacyUserProfileCustomizations.stylesheets` → `true`
   * `svg.context-properties.content.enabled` → `true`
   * `layout.css.has-selector.enabled` → `true`
-* **Optional recommended extension:** [Adaptive Tab Bar Colour](https://addons.mozilla.org/firefox/addon/adaptive-tab-bar-colour/) (ATBC) for dynamic Safari-style headerbar tinting.
+* **Required extension:** [Adaptive Tab Bar Colour](https://addons.mozilla.org/firefox/addon/adaptive-tab-bar-colour/) (ATBC) — a dependency for dynamic Safari-style headerbar tinting.
 
 ## 🎨 What's Inside & What's Changed
 
@@ -85,12 +85,13 @@ Inside the `MacFox/` directory, there are extra stylesheets you can import or to
        ├── userContent.css
        └── MacFox/
    ```
-6. *(Optional)* Install [Adaptive Tab Bar Colour](https://addons.mozilla.org/firefox/addon/adaptive-tab-bar-colour/) from Firefox Add-ons if you want Safari-style dynamic tab bar coloring.
+6. Install [Adaptive Tab Bar Colour](https://addons.mozilla.org/firefox/addon/adaptive-tab-bar-colour/) from Firefox Add-ons — it is required for Safari-style dynamic tab bar coloring.
 7. Restart Firefox to apply the theme.
 
 ## 🙏 Credits
 
 * Massive credit to [vinceliuice](https://github.com/vinceliuice) for creating the original WhiteSur Firefox theme that this project is based on.
+* [Claude](https://claude.com/product/claude-code) (Anthropic) — AI contributor for CSS theming, bug fixes, and documentation.
 
 ## Acknowledgments
 
