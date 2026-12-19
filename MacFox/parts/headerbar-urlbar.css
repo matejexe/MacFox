@@ -3,9 +3,11 @@
 @namespace xul "http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul";
 
 #urlbar {
-	--urlbar-height: 30.00px !important;
-	/* No horizontal overhang when open: keep bar and dropdown edges equal. */
+	--urlbar-height: 29px !important;
+	/* No overhang or input growth when open: keep bar and dropdown edges equal. */
 	--urlbar-background-overhang-open: 0px !important;
+	--urlbar-input-growth-open-inline: 0px !important;
+	--urlbar-input-growth-open-block: 0px !important;
 }
 #urlbar, #searchbar {
 	font-size: 1.2em !important;
@@ -40,11 +42,17 @@ toolbarspring {
 /* URL bar */
 #urlbar, #PopupSearchAutoComplete {
 	box-shadow: none !important;
-	background: var(--gnome-popover-background) !important;
-	border-radius: 8px !important;
 	opacity: 0.8 !important;
 	filter: saturate(0%) !important;
 	transition: opacity 300ms !important;
+}
+#urlbar {
+	background: transparent !important;
+	border-radius: 0 !important;
+}
+#PopupSearchAutoComplete {
+	background: var(--gnome-popover-background) !important;
+	border-radius: 8px !important;
 }
 #urlbar:hover,
 #urlbar[focused],
@@ -57,9 +65,14 @@ toolbarspring {
 	box-shadow: none !important;
 	border: 0 !important;
 	background: transparent !important;
-	border-radius: 8px !important;
+	border-radius: 0 !important;
 }
 
+#urlbar[breakout][breakout-extend],
+#urlbar[open],
+#urlbar[popover-open] {
+	border-radius: 0 !important;
+}
 #urlbar[breakout][breakout-extend] {
 	top: 9.5px !important;
 	width: var(--urlbar-width) !important;
@@ -86,6 +99,7 @@ toolbarspring {
 	color: var(--gnome-toolbar-color) !important;
 	margin: 0 !important;
 	width: 100% !important;
+	border-radius: 0 !important;
 }
 
 /* ...and the colours Firefox paints the results from, which the rule above
@@ -152,12 +166,12 @@ toolbarspring {
 	margin-top: 6px !important;
 	margin-bottom: 2px !important;
 	padding: 8px !important;
-	background: var(--gnome-popover-background) !important;
+	background: transparent !important;
 	/* --gnome-entry-border-color was never defined anywhere in the tree, so
 	 * this border was dropped as invalid. --gnome-popover-border-color is
 	 * the edge colour every palette actually declares. */
 	border-top: 1px solid var(--gnome-popover-border-color) !important;
-	border-radius: 0 0 5px 5px !important;
+	border-radius: 0 !important;
 }
 
 .searchbar-engine-one-off-item {

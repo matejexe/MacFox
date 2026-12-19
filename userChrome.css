@@ -26,6 +26,11 @@
   --gnome-urlbar-background: var(--toolbar-field-background-color, color-mix(in srgb, var(--toolbar-color, #ffffff) 10%, transparent)) !important;
   --gnome-focused-urlbar-background: var(--toolbar-field-focus-background-color, var(--toolbar-bgcolor, #242428)) !important;
   --gnome-urlbar-color: var(--toolbar-field-color, var(--toolbar-color, #ffffff)) !important;
+
+  /* Shared open URL bar + dropdown surface: adaptive ATBC base and edge. */
+  --macfox-urlbar-surface-color: var(--lwt-accent-color, var(--toolbar-bgcolor, #1c1c20)) !important;
+  --macfox-urlbar-surface-overlay: color-mix(in srgb, var(--toolbar-color, #ffffff) 6%, transparent) !important;
+  --macfox-urlbar-border-color: color-mix(in srgb, var(--toolbar-color, #ffffff) 16%, transparent) !important;
 }
 
 /* Popouts match the adaptive tab bar colour */
@@ -87,18 +92,21 @@ panel,
 #urlbar[open] > .urlbar-background,
 #urlbar[popover-open] > .urlbar-background,
 #urlbar[focused] > .urlbar-background {
-  background: var(--toolbar-field-focus-background-color, var(--toolbar-bgcolor, rgba(36, 36, 40, 0.85))) !important;
-  border: 1px solid color-mix(in srgb, var(--toolbar-color, #ffffff) 16%, transparent) !important;
-  border-radius: var(--arrowpanel-border-radius, 8px) !important;
+  background-color: var(--macfox-urlbar-surface-color) !important;
+  background-image: linear-gradient(
+    var(--macfox-urlbar-surface-overlay),
+    var(--macfox-urlbar-surface-overlay)
+  ) !important;
+  border: 1px solid var(--macfox-urlbar-border-color) !important;
+  border-radius: 0 !important;
   outline: none !important;
   box-shadow: none !important;
 }
 
-/* Open bar joins the dropdown below into one continuous frame */
+/* Open bar joins the dropdown below at the exact same width. */
 #urlbar[open] > .urlbar-background,
 #urlbar[popover-open] > .urlbar-background {
-  border-bottom-left-radius: 0 !important;
-  border-bottom-right-radius: 0 !important;
+  inset-inline: 0 !important;
 }
 
 /* Sit directly under the URL bar and fill the anchored width */
@@ -106,10 +114,10 @@ panel,
   width: auto !important;
   max-width: none !important;
   box-sizing: border-box !important;
-  margin-inline: auto !important;
+  margin-inline: 0 !important;
   inset-inline: 0 !important;
   padding: 0 !important;
-  border-radius: var(--arrowpanel-border-radius, 8px) !important;
+  border-radius: 0 !important;
   background: transparent !important;
   box-shadow: none !important;
   border: none !important;
@@ -137,15 +145,13 @@ panel,
 /* Popover background uses a solid adaptive base so bookmarks/page text never bleed through */
 .urlbarView-background {
   inset-inline: 0 !important;
-  background-color: var(--lwt-accent-color, var(--toolbar-bgcolor, #1c1c20)) !important;
+  background-color: var(--macfox-urlbar-surface-color) !important;
   background-image: linear-gradient(
-    color-mix(in srgb, var(--toolbar-color, #ffffff) 6%, transparent),
-    color-mix(in srgb, var(--toolbar-color, #ffffff) 6%, transparent)
+    var(--macfox-urlbar-surface-overlay),
+    var(--macfox-urlbar-surface-overlay)
   ) !important;
   backdrop-filter: blur(28px) !important;
-  border-radius: var(--arrowpanel-border-radius, 8px) !important;
-  border-top-left-radius: 0 !important;
-  border-top-right-radius: 0 !important;
-  border: 1px solid color-mix(in srgb, var(--toolbar-color, #ffffff) 14%, transparent) !important;
+  border-radius: 0 !important;
+  border: 1px solid var(--macfox-urlbar-border-color) !important;
   box-shadow: var(--gnome-popover-shadow, 0 14px 36px rgba(0, 0, 0, 0.45)) !important;
 }
