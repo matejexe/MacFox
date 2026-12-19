@@ -11,6 +11,9 @@ A macOS-inspired CSS theme for Firefox's browser UI — traffic-light window con
 > [!IMPORTANT]
 > MacFox is under active development, and Firefox UI updates can break `userChrome.css` themes. Pause automatic Firefox updates when convenient, and check that **Adaptive Tab Bar Colour** is installed — it is required for the Safari-style adaptive headerbar tint.
 
+> [!CAUTION]
+> **Light mode still needs a lot of work and is buggy.** Use dark mode for now.
+
 ## Quick Start
 
 1. **Flip the required prefs.** Open `about:config` and set each of these to `true`:
