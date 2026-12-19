@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest an improvement or new visual tweak for MacFox
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or idea
+      description: What part of the Firefox UI could look or work better?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed change
+      description: Describe the styling or behavior you'd like, with a screenshot or reference if helpful.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Optional — anything else that might solve this.
+    validations:
+      required: false

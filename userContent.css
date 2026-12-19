@@ -1,0 +1,52 @@
+/* Content documents: about: pages and the web.
+ * The chrome half of the theme is userChrome.css -> MacFox/theme.css.
+ *
+ * The directory is MacFox with a capital S. These used to read "Macfox",
+ * which resolves on macOS and Windows and silently fails on a case-sensitive
+ * filesystem, leaving Linux users with no content colours at all. */
+@import "MacFox/colors/light.css";
+@import "MacFox/colors/dark.css";
+/* Colour themes. install.sh -t copies exactly one of these into the profile;
+ * the others are absent and their @import is ignored, which is how theme.css
+ * lists them too. Without this the palette reached the chrome and stopped at
+ * the content edge, so about:preferences kept the base theme's colours.
+ *
+ * A palette is variables plus one chrome-only rule -- #urlbar, opting out of
+ * the idle desaturation in parts/headerbar-urlbar.css -- which from here also
+ * reaches a web page that happens to use that id. It only unsets a filter and
+ * an opacity, and colors/light.css has always pushed rather more than that at
+ * every page (--focus-outline-color, --in-content-*), so this is not new
+ * ground; worth knowing about all the same. */
+@import "MacFox/custom/theme-ayu-mirage.css";
+@import "MacFox/custom/theme-catppuccin-frappe.css";
+@import "MacFox/custom/theme-catppuccin-latte.css";
+@import "MacFox/custom/theme-catppuccin-macchiato.css";
+@import "MacFox/custom/theme-catppuccin-mocha.css";
+@import "MacFox/custom/theme-dracula.css";
+@import "MacFox/custom/theme-everforest-dark.css";
+@import "MacFox/custom/theme-github-dark.css";
+@import "MacFox/custom/theme-gruvbox-dark.css";
+@import "MacFox/custom/theme-gruvbox-light.css";
+@import "MacFox/custom/theme-material-ocean.css";
+@import "MacFox/custom/theme-material-palenight.css";
+@import "MacFox/custom/theme-monokai-pro.css";
+@import "MacFox/custom/theme-night-owl.css";
+@import "MacFox/custom/theme-nord.css";
+@import "MacFox/custom/theme-one-dark.css";
+@import "MacFox/custom/theme-rose-pine.css";
+@import "MacFox/custom/theme-solarized-dark.css";
+@import "MacFox/custom/theme-solarized-light.css";
+@import "MacFox/custom/theme-tokyonight.css";
+/* Maps the palette onto Firefox's in-content design tokens. */
+@import "MacFox/parts/in-content.css";
+/* Increase contrast: automatic under the OS setting (loaded via
+ * theme.css -> parts/contrast.css with prefers-contrast: more media query).
+ * The unconditional custom sheet is no longer needed since the OS-level
+ * media query handles it exclusively. */
+@import "MacFox/parts/contrast.css";
+
+@-moz-document url-prefix(about:sessionrestore), url(about:addons), url(about:preferences){
+	body {
+		background-color: var(--new-tab-background) !important;
+	}
+}

@@ -1,0 +1,26 @@
+# Local Claude/CLI settings — may contain API keys and machine-specific paths
+.claude/settings.json
+.claude/settings.json.graphify-bak
+.claude/settings.local.json
+.claude/*.bak
+.claude/*.graphify-bak
+tree.txt
+
+# Generated knowledge-graph build artifacts
+graphify-out/
+
+# Local-only notes and upstream reference snapshot
+memory/
+original/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
