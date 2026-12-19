@@ -74,12 +74,9 @@ Inside the `MacFox/` directory, there are extra stylesheets you can import or to
 
 ## 🙏 Credits
 
-* Massive credit to [vinceliuice](https://github.com/vinceliuice) for creating the original WhiteSur Firefox theme that this project is based on.
+* Credit to [vinceliuice](https://github.com/vinceliuice) for creating the original WhiteSur Firefox theme that this project is based on.
 * [Claude](https://claude.com/product/claude-code) (Anthropic) — AI contributor for CSS theming, bug fixes, and documentation.
-
-## Acknowledgments
-
-* **Google Gemini** — Architecture & code assistance
-* **Bonsai 2.5 (PrismML)** — Local agentic coding & tool execution
+* **Google Gemini** (Google) — AI contributor for planning and architecturing this project.
+* **Ternary Bonsai 2.5** (PrismML) — AI contributor for coding.
 
 *Found a bug or have a suggestion? Feel free to open an issue or submit a pull request.* 🐛

@@ -14,7 +14,7 @@
   --gnome-toolbar-background: var(--toolbar-bgcolor, var(--lwt-accent-color, #1e1e1e)) !important;
   --gnome-inactive-toolbar-background: var(--toolbar-bgcolor, #242424) !important;
   --gnome-toolbar-color: var(--toolbar-color, var(--lwt-text-color, #ffffff)) !important;
-  --gnome-toolbar-border-color: color-mix(in srgb, var(--toolbar-color, var(--lwt-text-color, #ffffff)) 25%, transparent) !important;
+  --gnome-toolbar-border-color: color-mix(in srgb, var(--toolbar-color, var(--lwt-text-color, #ffffff)) 8%, transparent) !important;
 
   /* Tab colors */
   --gnome-tabbar-tab-background: transparent !important;
