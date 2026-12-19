@@ -2,6 +2,9 @@
 .claude/settings.json
 .claude/settings.json.graphify-bak
 .claude/settings.local.json
+.claude/*.bak
+.claude/*.graphify-bak
+tree.txt
 
 # Generated knowledge-graph build artifacts
 graphify-out/
